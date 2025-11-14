@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(228, 227, 225);
+            color: rgb(82, 17, 17);
+        }
+        #bgvideo{
+            position: fixed;
+            right: 0;
+            bottom: 0;
+            min-width: 100vw;
+            min-height: 100vh;
+            object-fit: cover;
+            z-index: -2;
+            opacity: 0.9;
+        }
+        header{
+            background-color: rgb(200, 185, 185);
+            color: rgb(74, 63, 63);
+            padding: 12px;
+            text-align: center;
+        }
+        header a{
+            color: blue;
+            margin: 0 15px;
+            text-decoration: none;
+         
+            font-weight: bold;
+        }
+        .menu-section{
+            padding: 40px 20px;
+        }
+        .menu-section h2{
+            font-size: 30px;
+            margin: 20px 0;
+            display: inline-block;
+        }
+        .menu-grid{
+            display: grid;
+            grid-template-columns: repeat(auto-fill,minmax(220px,1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .menu-item{
+            background: lightslategray;
+            border: 2px solid black;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 1);
+            transition: transform 0.2 ease;
+        }
+        .menu-item:hover{
+            transform: scale(1.05);
+            background-color: rgb(200, 185, 185);
+        }
+        .menu-item h3{
+            /* font-size: large; */
+            font-size: large;
+        }
+        footer{
+            text-align: center;
+            background-color: rgb(153, 133, 133);
+            color: rgb(231, 215, 177);
+            padding: 5px;
+            /* border-top: 4px solid #a1866f; */
+        }
+        h2 {
+            background-color: aliceblue;
+            border-radius: 10px;
+            padding: 5px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 1);
+            border: 2px solid black;
+        }
+        header {
+            border-radius: 10px;
+            padding: 10px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 1);
+            border: 2px solid black;
+        }
+        .menu-item img{
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        header a:hover{
+            color: rgb(12, 60, 60);
+            background-color: rgb(252, 152, 152);
+        }
+
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce</title>
+</head>
+<body>
+    <video autoplay muted loop id="bgvideo">
+        <source src="video.mp4">
+    </video>
+    <header>
+        <h1>Welcome to S-Mart</h1>
+        <p>All your needs at one stop!</p>
+        <nav>
+            <a href="index.html">Menu-Items</a>
+            <a href="contact.html">Contact</a>
+            <a href="services.html">Services</a>
+        </nav>
+    </header>
+    <div class="menu-section">
+        <h2>Grocery</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <a href="chocolate.html"><img src="cho.jpg" alt="Loading"></a>
+                <!-- <img src="cho.jpg" alt="Loading"> -->
+                <h3>Dairy Milk, Chocolates etc..</h3>
+                <p>Very Sweet Chocolates</p>
+                <span>$5.6</span>
+            </div>
+            <div class="menu-item">
+                <a href="chocolate.html"><img src="cosm.jpg" alt="Loading"></a>
+                <!-- <img src="cosm.jpg" alt="Loading"> -->
+                <h3>Cosmetics, Makeup Kit etc..</h3>
+                <p>Beautiful Products for glowing Skin</p>
+                <span>$20.3</span>
+            </div>
+            <div class="menu-item">
+                <a href="chocolate.html"><img src="piz.jpg" alt="Loading"></a>
+                <!-- <img src="piz.jpg" alt="Loading"> -->
+                <h3>Pizza, Burger etc..</h3>
+                <p>Enjoy with our new collection of items</p>
+                <span>$10.0</span>
+            </div>
+            <div class="menu-item">
+                <a href="chocolate.html"><img src="kit.jpg" alt="Loading"></a>
+                <!-- <img src="kit.jpg" alt="Loading"> -->
+                <h3>Kitchen items, etc..</h3>
+                <p>All home applicable items are available</p>
+                <span>$8.4</span>
+            </div>
+        </div>
+        <h2>Sports</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <a href="sports.html"><img src="sho.jpg" alt="Loading"></a>
+                <!-- <img src="sho.jpg" alt="Loading"> -->
+                <h3>Running Shoe</h3>
+                <p>Very comfortabe</p>
+                <span>$57.8</span>
+            </div>
+            <div class="menu-item">
+                <a href="sports.html"><img src="bad.jpg" alt="Loading"></a>
+                <!-- <img src="bad.jpg" alt="Loading"> -->
+                <h3>Badmition</h3>
+                <p>Rackets</p>
+                <span>$500</span>
+            </div>
+            <div class="menu-item">
+                <a href="sports.html"><img src="stt.jpg" alt="Loading"></a>
+                <!-- <img src="stt.jpg" alt="Loading"> -->
+                <h3>Sport Tshirts</h3>
+                <p>Cotton, Nylon etc..</p>
+                <span>$150</span>
+            </div>
+            <div class="menu-item">
+                <a href="sports.html"><img src="he.jpg" alt="Loading"></a>
+                <!-- <img src="he.jpg" alt="Loading"> -->
+                <h3>Sport Helmet</h3>
+                <p>Strong Helmets for bike rides etc..</p>
+                <span>$1500</span>
+            </div>            
+        </div>
+        <h2>Clothing</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <a href="ethnic.html"><img src="for.jpg" alt="Loading"></a>
+                <!-- <img src="for.jpg" alt="Loading"> -->
+                <h3>Formals</h3>
+                <p>Very Classic shirts</p>
+                <span>$14.8</span>
+            </div>
+            <div class="menu-item">
+                <a href="ethnic.html"><img src="nonf.jpg" alt="Loading"></a>
+                <!-- <img src="nonf.jpg" alt="Loading"> -->
+                <h3>Non-Formals</h3>
+                <p>Very Stylish</p>
+                <span>$20.2</span>
+            </div>
+            <div class="menu-item">
+                <a href="ethnic.html"><img src="tstf.jpg" alt="Loading"></a>
+                <!-- <img src="tstf.jpg" alt="Loading"> -->
+                <h3>T-Shirts</h3>
+                <p>Very Commfortable</p>
+                <span>$18.3</span>
+            </div>
+            <div class="menu-item">
+                <a href="ethnic.html"><img src="ethw.jpg" alt="Loading"></a>
+                <!-- <img src="ethw.jpg" alt="Loading"> -->
+                <h3>Ethnic Wear</h3>
+                <p>All function ethnical wears</p>
+                <span>$20.2</span>
+            </div>
+
+    </div>
+    <footer>
+        <p>&copy; 2025 S-Mart Shopping | More</p>
+        <p>Follow us on <a href="www.smart.com">www.smart.com</a></p>
+    </footer>
+</body>
+</html>
